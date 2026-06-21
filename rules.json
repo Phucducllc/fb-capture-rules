@@ -4,10 +4,11 @@
   "saved": { "enabled": true },
   "onlyMe": {
     "enabled": true,
-    "privacyPrefix": "^(quyen rieng tu:|privacy:)",
+    "audiencePrefixes": ["da chia se voi", "shared with", "quyen rieng tu:", "privacy:"],
     "labels": ["chi minh toi", "only me"],
+    "audienceFilter": ["only_me"],
     "minTextLen": 15,
-    "maxClimb": 18
+    "maxClimb": 20
   },
   "permalink": "/posts/|story_fbid|permalink\\.php|/videos/|/reel/",
   "videoIds": ["[?&]v=(\\d+)", "/reel/(\\d+)", "/videos/(\\d+)"],

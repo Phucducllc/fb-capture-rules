@@ -1,0 +1,23 @@
+{
+  "version": "2026-06-21",
+  "note": "Remote tuning rules for the FB capture extension. Edit + push -> extension picks up next run (raw cache ~5min). Regex fields are strings compiled with new RegExp(); matched on diacritic-stripped lowercase text unless noted.",
+  "saved": { "enabled": true },
+  "onlyMe": {
+    "enabled": true,
+    "privacyPrefix": "^(quyen rieng tu:|privacy:)",
+    "labels": ["chi minh toi", "only me"],
+    "minTextLen": 15,
+    "maxClimb": 18
+  },
+  "permalink": "/posts/|story_fbid|permalink\\.php|/videos/|/reel/",
+  "videoIds": ["[?&]v=(\\d+)", "/reel/(\\d+)", "/videos/(\\d+)"],
+  "authorLine": "^(bài viết của|bai viet cua|posted by|từ )",
+  "seeMore": ["see more", "xem them"],
+  "checkpoints": [
+    "unusual activity",
+    "hoạt động bất thường",
+    "xác nhận danh tính",
+    "we limit how often",
+    "tạm thời bị chặn"
+  ]
+}
